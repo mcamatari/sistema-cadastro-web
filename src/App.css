@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* FUNDO ORIGINAL */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  gap: 0;
+
+  background:
+    radial-gradient(ellipse at 15% 20%, #ffffff 0%, transparent 35%),
+    radial-gradient(ellipse at 85% 25%, #d9c9f4 0%, transparent 40%),
+    radial-gradient(ellipse at 50% 85%, #f4a9c4 0%, transparent 45%),
+    linear-gradient(135deg, #dcd5f2, #f9d8e5, #f6c1ad);
+}
+
+/* LADO ESQUERDO */
+.welcome {
+  flex: 1;
+  max-width: 550px;
+  color: white;
+  padding: 30px;
+}
+
+.welcome h1 {
+  font-size: clamp(48px, 7vw, 76px);
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.welcome h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 7vw, 76px);
+  font-weight: normal;
+  margin-left: 12px;
+}
+
+.welcome p {
+  margin-top: 25px;
+  font-size: 17px;
+  letter-spacing: 1px;
+  color: #fff8fc;
+}
+
+/* DIVISÓRIA CENTRAL */
+.divisoria {
+  width: 1px;
+  min-height: 300px;
+  align-self: center;
+  background: rgba(255, 255, 255, 0.8);
+  margin: 0 65px;
+  flex-shrink: 0;
+}
+
+/* FORMULÁRIO TRANSPARENTE */
+.login {
+  width: 100%;
+  max-width: 380px;
+  padding: 30px 10px;
+  text-align: center;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+}
+
+.login-logo {
+  display: block;
+  width: 82px;
+  height: 82px;
+  object-fit: contain;
+  margin: 0 auto 18px;
+  filter: drop-shadow(0 5px 10px rgba(150, 80, 120, 0.12));
+}
+
+.login h3 {
+  color: white;
+  font-size: 25px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  color: white;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+/* CAMPOS */
+.login form {
+  width: 100%;
+}
+
+.login label {
+  display: block;
+  text-align: left;
+  color: white;
+  font-size: 13px;
+  margin: 15px 0 7px;
+}
+
+.login input {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.45);
+  color: #655477;
+  font-size: 14px;
+  outline: none;
+}
+
+.login input::placeholder {
+  color: #8f7d96;
+}
+
+.login input:focus {
+  background: rgba(255, 255, 255, 0.75);
+  border-color: white;
+}
+
+.login input[type="date"] {
+  color: #655477;
+}
+
+/* BOTÕES ROSA */
+.login button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #e9a5c1, #cf83aa);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(150, 80, 120, 0.25);
+}
+
+.login button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* LINKS */
+.login a {
+  color: white;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.login a:hover {
+  color: #8f527b;
+}
+
+/* MENSAGENS */
+.mensagem {
+  margin-top: 20px;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* DADOS DA PÁGINA PRINCIPAL */
+.dados-usuario {
+  color: white;
+  text-align: left;
+  line-height: 2;
+  margin: 20px 0;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 700px) {
+  .container {
+    flex-direction: column;
+    padding: 35px 25px;
+  }
+
+  .welcome {
+    text-align: center;
+    padding: 20px 0;
+  }
+
+  .welcome h1,
+  .welcome h2 {
+    font-size: 48px;
+  }
+
+  .divisoria {
+    width: 80%;
+    min-height: 0;
+    height: 1px;
+    margin: 20px 0;
+  }
+
+  .login {
+    max-width: 380px;
+  }
+}
